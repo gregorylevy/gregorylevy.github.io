@@ -12,15 +12,9 @@ nav_order: 3
 
 Tutorials for Core Econometrics within the MPhil in Economics. 
 
-**Stipendiary Lecturer in Economics — Somerville College, University of Oxford** *(Michaelmas 2026)*
+**Stipendiary Lecturer in Economics — Somerville College, University of Oxford** *(2026 – 2027)* 
 
-Core Microeconomics tutorials and undergraduate PPE admissions.
-
-**External Tutor — St Catherine's College, University of Oxford** *(Michaelmas 2026)*
-
-Two courses for visiting students from the US:
-- Political Economy of AI and Global Governance
-- Economics of Machine Learning
+Core Microeconomics tutorials, undergraduate PPE admissions, and an extracurricular Machine Learning and Economics course.
 
 **Out-of-College Tutor in Economics — Magdalen College, University of Oxford** *(2026 – present)*
 
@@ -29,6 +23,12 @@ Supervisor for an undergraduate thesis in economics.
 <br>
 
 ***Previous:***
+
+**External Tutor — St Catherine's College, University of Oxford** *(Michaelmas 2026)*
+
+Two courses for visiting students from the US:
+- Political Economy of AI and Global Governance
+- Economics of Machine Learning
 
 **Stipendiary Lecturer in Economics — Magdalen College, University of Oxford** *(2024 – 2025)*
 
